@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 17,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"owner\": \"Julia\",\n      \"task\": \"Double-check backup logs for the past week to ensure everything is accounted for\",\n      \"due_date\": \"Monday\"\n    },\n    {\n      \"owner\": \"Sarah\",\n      \"task\": \"Run a test restore on the staging environment\",\n      \"due_date\": \"Before the next sprint kicks off\"\n    },\n    {\n      \"owner\": \"Paul\",\n      \"task\": \"Create a short document outlining responsibilities for backup test steps and share with the team\",\n      \"due_date\": \"The 3rd\"\n    }\n  ],\n  \"decisions\": [\n    \"Split backup testing duties: Julia will handle logs, and Sarah will handle restores.\",\n    \"Keep the automation discussion on hold and revisit it at the next meeting.\"\n  ],\n  \"open_questions\": [\n    \"How will test results be tracked across different environments?\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.027649053,
+  "prompt_tokens": 355,
+  "prompt_time": 0.034085209,
+  "completion_tokens": 224,
+  "completion_time": 0.556085456,
+  "total_tokens": 579,
+  "total_time": 0.590170665
+ },
+ "latency_s": 0.7
+}

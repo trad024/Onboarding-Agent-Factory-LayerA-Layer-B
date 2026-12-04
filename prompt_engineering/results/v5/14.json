@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 14,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together a revised timeline and send it to the client\",\n      \"owner\": \"Nina\",\n      \"deadline\": \"Friday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check schedule to see who is free for extra hands for draft sections\",\n      \"owner\": \"Youssef\",\n      \"deadline\": \"Monday morning\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Negotiate a new final delivery date with the client\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"mid-January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Package and ship partial deliverables to the client\",\n      \"owner\": null,\n      \"deadline\": \"early next week\",\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Flag billing impact and inform finance team\",\n      \"owner\": \"Peter\",\n      \"deadline\": \"after the meeting\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Note the new deadline in the project plan\",\n      \"owner\": \"Nina\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Confirm resource availability and report if speed-up is possible\",\n      \"owner\": \"Youssef\",\n      \"deadline\": \"Monday\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The client accepts the revised delivery date of mid-January for the final report\",\n    \"Partial deliverables will be sent to the client next week\"\n  ],\n  \"open_questions\": [\n    \"Can we bring on additional staff to meet the original promise?\",\n    \"What is the billing impact for the delay?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.056229704,
+  "prompt_tokens": 1530,
+  "prompt_time": 0.110529538,
+  "completion_tokens": 435,
+  "completion_time": 0.853366394,
+  "total_tokens": 1965,
+  "total_time": 0.963895932
+ },
+ "latency_s": 1.14
+}

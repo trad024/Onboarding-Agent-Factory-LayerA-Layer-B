@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 19,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull the latest scan results\",\n      \"owner\": \"Lisa\",\n      \"deadline\": null,\n      \"status\": \"tentative\"\n    },\n    {\n      \"task\": \"Schedule the external audit and send out the invites\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Update the risk register with the internal review findings\",\n      \"owner\": \"Karim\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Review the policy on AI-driven note-taking tools\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    }\n  ],\n  \"decisions\": [\n    \"Approve the purchase of the new vulnerability scanning platform\",\n    \"Push the penetration test to mid-January\"\n  ],\n  \"open_questions\": []\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.051959057,
+  "prompt_tokens": 1447,
+  "prompt_time": 0.145769629,
+  "completion_tokens": 235,
+  "completion_time": 0.67315362,
+  "total_tokens": 1682,
+  "total_time": 0.818923249
+ },
+ "latency_s": 0.97
+}

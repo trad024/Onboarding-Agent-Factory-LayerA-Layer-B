@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 12,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Run a short-term pilot on AWS to evaluate handling of peak loads\",\n      \"owner\": \"Paul\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Monitor Azure for components tightly coupled with the existing Microsoft ecosystem\",\n      \"owner\": \"John\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Set up a quick benchmark on GCP for ML workloads to generate comparison numbers\",\n      \"owner\": \"David\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Gather security and compliance documentation from each cloud provider\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    }\n  ],\n  \"decisions\": [\n    \"The team will proceed with a multi-cloud evaluation strategy involving pilots and benchmarks on AWS, Azure, and GCP before making a final selection.\"\n  ],\n  \"open_questions\": [\n    \"Which cloud provider offers the best overall fit considering service breadth, existing Microsoft stack integration, AI/analytics capabilities, cost-effectiveness, and data residency compliance?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.09919855,
+  "prompt_tokens": 498,
+  "prompt_time": 0.046322584,
+  "completion_tokens": 293,
+  "completion_time": 0.41718231,
+  "total_tokens": 791,
+  "total_time": 0.463504894
+ },
+ "latency_s": 0.64
+}

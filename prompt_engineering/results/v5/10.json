@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 10,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together a list of the features we actually rely on and rank them by importance\",\n      \"owner\": \"Emma\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check out the top alternative CRM and spin up a demo environment\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"mid-January, say the 15th\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Line up a quick comparison sheet including pricing, integration points, and user feedback\",\n      \"owner\": \"Emma\",\n      \"deadline\": \"in about two weeks\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Gather the detailed feature list of the current CRM and note down integration spots\",\n      \"owner\": \"John\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [],\n  \"open_questions\": [\n    \"What exactly do we need to hook into (e.g., ERP, email system) for the new CRM?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.019456951,
+  "prompt_tokens": 1501,
+  "prompt_time": 0.114149958,
+  "completion_tokens": 272,
+  "completion_time": 0.575238547,
+  "total_tokens": 1773,
+  "total_time": 0.689388505
+ },
+ "latency_s": 0.84
+}

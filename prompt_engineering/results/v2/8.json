@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 8,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"owner\": \"Alice\",\n      \"task\": \"Follow up with finance to push for budget confirmation\",\n      \"due_date\": \"End of the week\"\n    },\n    {\n      \"owner\": \"Ahmed\",\n      \"task\": \"Prepare first batch of creative concepts and upload them to the shared folder\",\n      \"due_date\": \"Monday morning\"\n    },\n    {\n      \"owner\": \"Ahmed\",\n      \"task\": \"Map out feasible low-cost channel options (e.g., community forums, niche newsletters, organic TikTok/Instagram reels)\",\n      \"due_date\": \"Not specified\"\n    }\n  ],\n  \"decisions\": [\n    \"Hold off on final media-buy decisions until the budget is confirmed by finance.\"\n  ],\n  \"open_questions\": [\n    \"What is the target ROI for this campaign?\",\n    \"Which social platforms should be prioritized once the budget is approved?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.112245641,
+  "prompt_tokens": 549,
+  "prompt_time": 0.043421304,
+  "completion_tokens": 221,
+  "completion_time": 0.481606327,
+  "total_tokens": 770,
+  "total_time": 0.525027631
+ },
+ "latency_s": 0.73
+}

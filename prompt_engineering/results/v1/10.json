@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 10,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"owner\": \"Emma\",\n      \"task\": \"Pull together a list of features currently relied upon and rank them by importance\",\n      \"due_date\": null\n    },\n    {\n      \"owner\": \"Emma\",\n      \"task\": \"Prepare alternative research including a comparison sheet (pricing, integration points, user feedback)\",\n      \"due_date\": \"2 weeks from meeting date\"\n    },\n    {\n      \"owner\": \"Kevin\",\n      \"task\": \"Set up a demo environment for the top alternative CRM\",\n      \"due_date\": \"January 15th\"\n    },\n    {\n      \"owner\": \"John\",\n      \"task\": \"Gather detailed feature list of the current CRM and note down integration spots\",\n      \"due_date\": null\n    }\n  ],\n  \"decisions\": [\n    \"Proceed with evaluating alternative CRM options to potentially improve automation and save time\",\n    \"Use a ranked feature list and demo environment to compare current vs. new systems\",\n    \"Include integration requirements (ERP, email system) in the evaluation criteria\"\n  ],\n  \"open_questions\": [\n    \"What specific integrations are required (e.g., ERP, email system)?\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.096958878,
+  "prompt_tokens": 378,
+  "prompt_time": 0.033642535,
+  "completion_tokens": 288,
+  "completion_time": 0.424313236,
+  "total_tokens": 666,
+  "total_time": 0.457955771
+ },
+ "latency_s": 0.68
+}

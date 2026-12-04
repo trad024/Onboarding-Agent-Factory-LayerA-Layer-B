@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 14,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"owner\": \"Nina\",\n      \"task\": \"Pull together a revised timeline and send it to the client\",\n      \"due_date\": \"Friday\"\n    },\n    {\n      \"owner\": \"Nina\",\n      \"task\": \"Note the new deadline in the project plan\",\n      \"due_date\": null\n    },\n    {\n      \"owner\": \"Youssef\",\n      \"task\": \"Check schedule to confirm resource availability for extra hands on draft sections\",\n      \"due_date\": \"Monday morning\"\n    },\n    {\n      \"owner\": \"Alice\",\n      \"task\": \"Contact client to negotiate new final delivery date and confirm acceptance of mid-January deadline\",\n      \"due_date\": \"Mid-January\"\n    },\n    {\n      \"owner\": \"Team\",\n      \"task\": \"Package and ship partial deliverables to the client\",\n      \"due_date\": \"Early next week\"\n    },\n    {\n      \"owner\": \"Peter\",\n      \"task\": \"Notify finance team about the billing impact of the shifted final date\",\n      \"due_date\": \"After the meeting\"\n    }\n  ],\n  \"decisions\": [\n    \"The final report delivery date is revised to mid-January.\",\n    \"Partial deliverables will be sent to the client early next week.\",\n    \"The client has accepted the revised delivery date of mid-January for the final report.\"\n  ],\n  \"open_questions\": [\n    \"Can additional staff be brought on to meet the original promise?\",\n    \"What is the specific billing impact for the delay?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.086655261,
+  "prompt_tokens": 480,
+  "prompt_time": 0.033858263,
+  "completion_tokens": 370,
+  "completion_time": 0.725041339,
+  "total_tokens": 850,
+  "total_time": 0.758899602
+ },
+ "latency_s": 0.93
+}

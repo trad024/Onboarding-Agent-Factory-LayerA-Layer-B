@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 10,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together a list of features currently relied upon and rank them by importance\",\n      \"owner\": \"Emma\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check out the top alternative CRM and spin up a demo environment\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"mid-January (the 15th)\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Create a comparison sheet covering pricing, integration points, and user feedback\",\n      \"owner\": \"Emma\",\n      \"deadline\": \"two weeks\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Gather the detailed feature list of the current CRM and note down integration spots\",\n      \"owner\": \"John\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The team will proceed with evaluating alternative CRM options by first documenting current feature usage and integration requirements, followed by a demo and comparison analysis.\"\n  ],\n  \"open_questions\": [\n    \"What specific systems (e.g., ERP, email system) need to be integrated with the new CRM?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.053183143,
+  "prompt_tokens": 540,
+  "prompt_time": 0.047048347,
+  "completion_tokens": 297,
+  "completion_time": 0.767923224,
+  "total_tokens": 837,
+  "total_time": 0.814971571
+ },
+ "latency_s": 0.95
+}

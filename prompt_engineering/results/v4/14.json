@@ -1,0 +1,20 @@
+{
+ "version": "v4",
+ "id": 14,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "1477fe1b5fe5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together a revised timeline and send it to the client\",\n      \"owner\": \"Nina\",\n      \"deadline\": \"Friday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Note the new deadline in the project plan\",\n      \"owner\": \"Nina\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check resource availability and report if speed-up is possible\",\n      \"owner\": \"Youssef\",\n      \"deadline\": \"Monday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Negotiate a new final delivery date with the client and settle the conversation\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"mid-January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Package and ship partial deliverables to the client\",\n      \"owner\": null,\n      \"deadline\": \"early next week\",\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Flag billing impact to the finance team\",\n      \"owner\": \"Peter\",\n      \"deadline\": \"after the meeting\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The client accepts the revised delivery date of mid-January for the final report\",\n    \"Partial deliverables will be sent to the client next week\"\n  ],\n  \"open_questions\": [\n    \"Whether additional staff can be brought on to meet the original promise\",\n    \"What the billing impact will be for the delay\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.030080191,
+  "prompt_tokens": 818,
+  "prompt_time": 0.081702041,
+  "completion_tokens": 388,
+  "completion_time": 0.916461277,
+  "total_tokens": 1206,
+  "total_time": 0.998163318
+ },
+ "latency_s": 1.12
+}

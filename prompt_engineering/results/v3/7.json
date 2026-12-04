@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 7,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together final launch checklist items and ensure everything is in place\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"End of the week\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Pull together marketing assets and have most visuals ready\",\n      \"owner\": \"Anna\",\n      \"deadline\": \"Tomorrow afternoon\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Notify sales team about launch details\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Prepare sales collateral\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Contact regional lead regarding Region X go-to-market strategy\",\n      \"owner\": \"Anna\",\n      \"deadline\": \"After the meeting\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Ensure legal sign-off, QA sign-off, and press release draft are checked off\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"Friday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Have graphics and copy ready for the press release\",\n      \"owner\": \"Anna\",\n      \"deadline\": \"Tomorrow afternoon\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Launch date is confirmed for November 15\",\n    \"Pricing tier is locked to the two-tier model discussed last week\"\n  ],\n  \"open_questions\": [\n    \"What is the go-to-market strategy for Region X?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.343960933,
+  "prompt_tokens": 538,
+  "prompt_time": 0.055596764,
+  "completion_tokens": 407,
+  "completion_time": 0.591195741,
+  "total_tokens": 945,
+  "total_time": 0.646792505
+ },
+ "latency_s": 1.1
+}

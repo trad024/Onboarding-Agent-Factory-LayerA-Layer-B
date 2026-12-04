@@ -1,0 +1,20 @@
+{
+ "version": "v4",
+ "id": 18,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "1477fe1b5fe5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Send a clarification email to align on roles\",\n      \"owner\": \"Laura\",\n      \"deadline\": \"mid-January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Pull together a brief summary of what’s already been reviewed\",\n      \"owner\": \"David\",\n      \"deadline\": \"Wednesday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check the calendar and set up a follow-up meeting before the next sprint\",\n      \"owner\": \"Mark\",\n      \"deadline\": \"before the next sprint\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Send the meeting invite\",\n      \"owner\": \"Mark\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [],\n  \"open_questions\": [\n    \"Who is responsible for authoring the report sections?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.955197221,
+  "prompt_tokens": 853,
+  "prompt_time": 0.093244642,
+  "completion_tokens": 233,
+  "completion_time": 0.516586558,
+  "total_tokens": 1086,
+  "total_time": 0.6098312
+ },
+ "latency_s": 1.68
+}

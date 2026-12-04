@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 5,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Investigate and triage the critical bug in module X\",\n      \"owner\": null,\n      \"deadline\": \"Monday morning\",\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Put together a fallback deployment plan\",\n      \"owner\": \"Mark\",\n      \"deadline\": \"January 15\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Update internal docs with information about the issue and work-arounds\",\n      \"owner\": \"David\",\n      \"deadline\": null,\n      \"status\": \"tentative\"\n    }\n  ],\n  \"decisions\": [\n    \"Postpone the release by one week\",\n    \"Add an extra QA resource for the rest of the sprint\"\n  ],\n  \"open_questions\": [\n    \"Who will ultimately own the bug in module X?\",\n    \"What is the root cause of the bug?\",\n    \"What measures will be taken for prevention?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.038195967,
+  "prompt_tokens": 531,
+  "prompt_time": 0.050987858,
+  "completion_tokens": 240,
+  "completion_time": 0.392573251,
+  "total_tokens": 771,
+  "total_time": 0.443561109
+ },
+ "latency_s": 0.59
+}

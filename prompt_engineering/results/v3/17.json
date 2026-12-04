@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 17,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Double-check the backup logs for the past week and make sure everything's accounted for\",\n      \"owner\": \"Julia\",\n      \"deadline\": \"Monday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Run a test restore on the staging environment\",\n      \"owner\": \"Sarah\",\n      \"deadline\": \"Before the next sprint kicks off\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Put together a short doc that spells out who is responsible for which backup test steps and share it with the team\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"By the 3rd\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Split backup testing duties: Julia will handle the logs and Sarah will handle the restores.\",\n    \"Keep the automation discussion on hold and revisit it at the next meeting.\"\n  ],\n  \"open_questions\": [\n    \"How will the team track the test results across environments?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 1.139140075,
+  "prompt_tokens": 517,
+  "prompt_time": 0.064958634,
+  "completion_tokens": 252,
+  "completion_time": 1.058550036,
+  "total_tokens": 769,
+  "total_time": 1.12350867
+ },
+ "latency_s": 2.35
+}

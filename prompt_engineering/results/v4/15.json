@@ -1,0 +1,20 @@
+{
+ "version": "v4",
+ "id": 15,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "1477fe1b5fe5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Update the financial model with the new $120,000 figure\",\n      \"owner\": \"Emma\",\n      \"deadline\": \"the 15th of January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Let the primary vendor know about the revised spending cap\",\n      \"owner\": \"Omar\",\n      \"deadline\": \"tomorrow afternoon\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Start working on a revised Q1 forecast based on the $120,000 limit\",\n      \"owner\": \"John\",\n      \"deadline\": \"in about two weeks\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Double-check that everything’s backed up before deleting the earlier budget proposal documents\",\n      \"owner\": \"John\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The final approved Q1 marketing budget is $120,000.\",\n    \"The earlier budget proposal documents should be archived.\"\n  ],\n  \"open_questions\": []\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.216653037,
+  "prompt_tokens": 990,
+  "prompt_time": 0.103698998,
+  "completion_tokens": 282,
+  "completion_time": 0.688840268,
+  "total_tokens": 1272,
+  "total_time": 0.792539266
+ },
+ "latency_s": 1.09
+}

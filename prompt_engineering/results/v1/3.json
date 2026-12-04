@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 3,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Draft and share the overall moving-day checklist\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"End of day\"\n    },\n    {\n      \"task\": \"Confirm loading dock reservation for the 3rd\",\n      \"owner\": \"Laura\",\n      \"deadline\": \"Immediate\"\n    },\n    {\n      \"task\": \"Email IT department to secure a window for disconnection/reconnection next Thursday\",\n      \"owner\": \"Sarah\",\n      \"deadline\": \"Next Thursday\"\n    },\n    {\n      \"task\": \"Check with Jess regarding parking permits for moving trucks\",\n      \"owner\": \"Laura\",\n      \"deadline\": \"Immediate\"\n    },\n    {\n      \"task\": \"Confirm power outlet count in the new space\",\n      \"owner\": \"Sarah\",\n      \"deadline\": \"After the meeting\"\n    },\n    {\n      \"task\": \"Update checklist with staging room details and facilities crew assignment\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"Before client call\"\n    }\n  ],\n  \"decisions\": [\n    \"Use the third-floor conference room as the designated staging area.\",\n    \"Use the in-house facilities crew (with forklift) for moving heavy items.\",\n    \"Schedule IT disconnection and reconnection for next Thursday to allow time for testing.\"\n  ],\n  \"open_questions\": [\n    \"Who is the primary contact for handling parking permits for the moving trucks? (Laura is checking with Jess to confirm if it is the admin team.)\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.124533353,
+  "prompt_tokens": 476,
+  "prompt_time": 0.035317277,
+  "completion_tokens": 365,
+  "completion_time": 0.800086474,
+  "total_tokens": 841,
+  "total_time": 0.835403751
+ },
+ "latency_s": 1.05
+}

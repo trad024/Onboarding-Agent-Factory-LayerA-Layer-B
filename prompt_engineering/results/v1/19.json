@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 19,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Pull the latest scan results\",\n      \"owner\": \"Lisa\"\n    },\n    {\n      \"task\": \"Update the risk register with the internal review findings\",\n      \"owner\": \"Karim\"\n    },\n    {\n      \"task\": \"Schedule the external audit and send out the invites\",\n      \"owner\": \"Sarah\"\n    }\n  ],\n  \"decisions\": [\n    \"Approve the purchase of the new vulnerability scanning platform\",\n    \"Postpone the penetration test to mid-January\",\n    \"Ignore the note in the shared document regarding budget approval as it is a template leftover\"\n  ],\n  \"open_questions\": [\n    \"Who will take ownership of reviewing the policy on AI-driven note-taking tools?\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.089279577,
+  "prompt_tokens": 324,
+  "prompt_time": 0.023091818,
+  "completion_tokens": 191,
+  "completion_time": 0.368374835,
+  "total_tokens": 515,
+  "total_time": 0.391466653
+ },
+ "latency_s": 0.58
+}

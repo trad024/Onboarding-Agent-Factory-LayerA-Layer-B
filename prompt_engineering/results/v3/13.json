@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 13,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Chase the backend team to get a firm date for the API delivery\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"Tomorrow\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Update the front-end sprint plan to shift integration stories to early January\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"15th of January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Confirm the revised API delivery date with the backend team\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"Tomorrow afternoon\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Flag the need for a fallback data mock for the demo and see if anyone can pick it up\",\n      \"owner\": \"Paul\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Proceed with the current UI mockups for the client demo\",\n    \"Postpone data integration until the API is stable\",\n    \"Schedule the client call after the API is expected to be ready\",\n    \"Have a data mock ready as a fallback for the demo in case the API is not ready\"\n  ],\n  \"open_questions\": [\n    \"What is the exact new API release date?\",\n    \"Will the API changes affect existing data schemas?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.017998833,
+  "prompt_tokens": 659,
+  "prompt_time": 0.048241211,
+  "completion_tokens": 332,
+  "completion_time": 0.711205187,
+  "total_tokens": 991,
+  "total_time": 0.759446398
+ },
+ "latency_s": 0.88
+}

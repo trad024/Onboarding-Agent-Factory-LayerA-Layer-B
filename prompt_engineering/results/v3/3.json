@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 3,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Draft the overall moving-day checklist and share it\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"End of the day\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Call the building manager to lock down the loading dock for the 3rd\",\n      \"owner\": \"Laura\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Email the IT department to get a window for next Thursday for disconnection and reconnection\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check with Jess about who handles parking permits for the moving trucks\",\n      \"owner\": \"Laura\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Confirm the power outlet count in the new space\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Note the staging room and facilities crew in the checklist\",\n      \"owner\": \"Alice\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The third-floor conference room will be used as the designated staging area.\",\n    \"The in-house facilities crew will handle the heavy items using their forklift.\"\n  ],\n  \"open_questions\": [\n    \"Who usually handles the parking permits for the moving trucks?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.065010562,
+  "prompt_tokens": 638,
+  "prompt_time": 0.045542353,
+  "completion_tokens": 376,
+  "completion_time": 0.752687353,
+  "total_tokens": 1014,
+  "total_time": 0.798229706
+ },
+ "latency_s": 0.98
+}

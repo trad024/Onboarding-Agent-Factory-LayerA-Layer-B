@@ -1,0 +1,20 @@
+{
+ "version": "v4",
+ "id": 2,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "1477fe1b5fe5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Put together a draft sign-up sheet for volunteers\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"Friday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Define the modules for the training workshop\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Create an outline for each module\",\n      \"owner\": null,\n      \"deadline\": \"next Thursday\",\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Match volunteers with topics after they pick their slots\",\n      \"owner\": \"Kevin\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Let people volunteer for slots first, then assign topics\",\n    \"Use a simple sign-up sheet to collect volunteers\",\n    \"Split the day into three slots: morning, midday, and afternoon\",\n    \"Each slot will have a specific training focus\",\n    \"Volunteers will pick the slot they want\",\n    \"Aim for next Thursday as the deadline for the agenda outline\"\n  ],\n  \"open_questions\": [\n    \"Who should take on creating the outline for each module?\",\n    \"What is the maximum number of participants per slot?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.021122444,
+  "prompt_tokens": 770,
+  "prompt_time": 0.071599497,
+  "completion_tokens": 324,
+  "completion_time": 0.662467314,
+  "total_tokens": 1094,
+  "total_time": 0.734066811
+ },
+ "latency_s": 0.86
+}

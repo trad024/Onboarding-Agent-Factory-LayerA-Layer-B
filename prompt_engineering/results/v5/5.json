@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 5,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Investigate and triage the critical bug in module X\",\n      \"owner\": null,\n      \"deadline\": \"Monday morning\",\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Put together a fallback deployment plan\",\n      \"owner\": \"Mark\",\n      \"deadline\": \"the 15th of January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Update internal docs with what we know about the issue and the work-arounds\",\n      \"owner\": \"David\",\n      \"deadline\": null,\n      \"status\": \"tentative\"\n    },\n    {\n      \"task\": \"Bring another QA person on board for the rest of the sprint\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    }\n  ],\n  \"decisions\": [\n    \"Postpone the release by a week\"\n  ],\n  \"open_questions\": [\n    \"Who will ultimately own the bug?\",\n    \"What is the root cause of the bug?\",\n    \"How can we prevent this bug in the future?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.093890141,
+  "prompt_tokens": 1492,
+  "prompt_time": 0.113164514,
+  "completion_tokens": 278,
+  "completion_time": 0.560846141,
+  "total_tokens": 1770,
+  "total_time": 0.674010655
+ },
+ "latency_s": 0.86
+}

@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 2,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Create a draft sign-up sheet for volunteer collection\",\n      \"owner\": \"Kevin\",\n      \"due_date\": \"Friday\"\n    },\n    {\n      \"task\": \"Define the training modules and create an outline for each\",\n      \"owner\": \"Unassigned\",\n      \"due_date\": \"Next Thursday\"\n    }\n  ],\n  \"decisions\": [\n    \"Volunteers will be collected via a simple sign-up sheet.\",\n    \"The workshop day will be split into three slots: morning, midday, and afternoon.\",\n    \"Volunteers will pick their preferred slot, and Kevin will match them with specific topics.\",\n    \"The deadline for the agenda outline is next Thursday.\"\n  ],\n  \"open_questions\": [\n    \"Who should take on the responsibility of creating the module outlines?\",\n    \"What is the maximum number of participants per slot? (Proposed cap of 10, pending team feedback)\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.028027019,
+  "prompt_tokens": 359,
+  "prompt_time": 0.036967416,
+  "completion_tokens": 230,
+  "completion_time": 0.621461615,
+  "total_tokens": 589,
+  "total_time": 0.658429031
+ },
+ "latency_s": 0.77
+}

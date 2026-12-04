@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 1,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Create homepage wireframes draft\",\n      \"owner\": \"Sarah\",\n      \"deadline\": \"end of the week\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Conduct SEO audit and create migration plan\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"Wednesday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Sketch layout with mobile-first approach and slim navigation\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Ensure metadata audit reflects mobile-first structure\",\n      \"owner\": \"Paul\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Contact client regarding sign-off on new color palette\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"after finishing SEO draft\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The redesign will follow a mobile-first design direction.\"\n  ],\n  \"open_questions\": [\n    \"Will the client sign off on the new color palette before the next review?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.087614263,
+  "prompt_tokens": 400,
+  "prompt_time": 0.031070857,
+  "completion_tokens": 292,
+  "completion_time": 0.561146142,
+  "total_tokens": 692,
+  "total_time": 0.592216999
+ },
+ "latency_s": 0.78
+}

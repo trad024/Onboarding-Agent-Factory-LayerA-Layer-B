@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 2,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Create a draft sign-up sheet for volunteers\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"Friday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Define the training modules\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Create an outline for each module\",\n      \"owner\": null,\n      \"deadline\": \"next Thursday\",\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Match volunteers with topics after they pick slots\",\n      \"owner\": \"Kevin\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The workshop will be split into three slots: morning, midday, and afternoon\",\n    \"Volunteers will pick their preferred slot first, and topics will be assigned afterwards\"\n  ],\n  \"open_questions\": [\n    \"What is the maximum number of participants per slot?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.350722951,
+  "prompt_tokens": 1482,
+  "prompt_time": 0.170174605,
+  "completion_tokens": 259,
+  "completion_time": 0.610289718,
+  "total_tokens": 1741,
+  "total_time": 0.780464323
+ },
+ "latency_s": 1.21
+}

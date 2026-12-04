@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 13,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Chase the backend team to get a firm date for the API\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"first thing tomorrow\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Shift front-end tasks to start after the API is stable and push integration stories to early January\",\n      \"owner\": \"Alice\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Update the sprint plan with the revised schedule\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"the 15th of January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Confirm the revised API delivery date with the backend team\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"tomorrow afternoon\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Create a fallback data mock for the demo\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    }\n  ],\n  \"decisions\": [\n    \"Proceed with the current UI mockups for the client demo\",\n    \"Postpone data integration until the API is stable\",\n    \"Schedule the client call after the API is expected to be ready\"\n  ],\n  \"open_questions\": [\n    \"What is the exact new API release date?\",\n    \"Will the API changes affect existing data schemas?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.154213964,
+  "prompt_tokens": 1620,
+  "prompt_time": 0.174428149,
+  "completion_tokens": 352,
+  "completion_time": 0.96397654,
+  "total_tokens": 1972,
+  "total_time": 1.138404689
+ },
+ "latency_s": 1.42
+}

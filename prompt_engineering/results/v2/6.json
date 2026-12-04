@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 6,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Review the budget for the new senior developer hire\",\n      \"owner\": \"Paul\",\n      \"due_date\": \"Monday morning\",\n      \"notes\": \"Paul will pull the latest budget spreadsheet. He noted this deadline could slip.\"\n    },\n    {\n      \"task\": \"Prepare the job posting for the senior developer role\",\n      \"owner\": \"Unassigned\",\n      \"due_date\": \"Before the next sprint kicks off\",\n      \"notes\": \"The team discussed drafting it themselves using last quarter's template, but Youssef explicitly stated that nobody has taken ownership of this task yet.\"\n    }\n  ],\n  \"decisions\": [\n    \"The team will wait for Sam's final confirmation before officially posting the job description, rather than posting a draft immediately.\",\n    \"The hiring process for the senior developer role is proceeding, with the goal of having the posting live before the next sprint begins.\"\n  ],\n  \"open_questions\": [\n    \"When will Sam return to provide the final sign-off on the job posting?\",\n    \"Who will take ownership of drafting and sending the job posting?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.01760672,
+  "prompt_tokens": 598,
+  "prompt_time": 0.048778963,
+  "completion_tokens": 261,
+  "completion_time": 0.562833509,
+  "total_tokens": 859,
+  "total_time": 0.611612472
+ },
+ "latency_s": 0.72
+}
