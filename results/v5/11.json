@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 11,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Put together a quick summary of the feedback heard so far\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"by the end of the week\",\n      \"status\": \"tentative\"\n    },\n    {\n      \"task\": \"Create a draft pilot schedule for the fourth remote day\",\n      \"owner\": null,\n      \"deadline\": \"next month\",\n      \"status\": \"unassigned\"\n    }\n  ],\n  \"decisions\": [],\n  \"open_questions\": [\n    \"What metrics will be used to measure if an extra remote day is worth it?\",\n    \"How will client-facing teams keep service levels steady?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.082631382,
+  "prompt_tokens": 1497,
+  "prompt_time": 0.121083453,
+  "completion_tokens": 165,
+  "completion_time": 0.364387043,
+  "total_tokens": 1662,
+  "total_time": 0.485470496
+ },
+ "latency_s": 0.66
+}

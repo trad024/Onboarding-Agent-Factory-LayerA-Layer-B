@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 7,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together final launch checklist items and ensure everything is in place\",\n      \"owner\": \"Kevin\",\n      \"due_date\": \"End of the week\"\n    },\n    {\n      \"task\": \"Pull together marketing assets (visuals)\",\n      \"owner\": \"Anna\",\n      \"due_date\": \"Tomorrow afternoon\"\n    },\n    {\n      \"task\": \"Ping the regional lead regarding Region X go-to-market strategy\",\n      \"owner\": \"Anna\",\n      \"due_date\": \"After the meeting\"\n    },\n    {\n      \"task\": \"Ensure legal sign-off, QA sign-off, and press release draft are checked off\",\n      \"owner\": \"Kevin\",\n      \"due_date\": \"Friday\"\n    },\n    {\n      \"task\": \"Prepare graphics and copy for the press release\",\n      \"owner\": \"Anna\",\n      \"due_date\": \"Tomorrow afternoon\"\n    }\n  ],\n  \"decisions\": [\n    \"Launch date is confirmed for November 15.\",\n    \"Pricing model is locked to the two-tier model discussed last week.\"\n  ],\n  \"open_questions\": [\n    \"What is the go-to-market strategy for Region X? (Requires input from the regional lead.)\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.308368317,
+  "prompt_tokens": 449,
+  "prompt_time": 0.032589259,
+  "completion_tokens": 298,
+  "completion_time": 0.627813308,
+  "total_tokens": 747,
+  "total_time": 0.660402567
+ },
+ "latency_s": 1.07
+}

@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 6,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Review the budget for the new hire\",\n      \"owner\": \"Paul\",\n      \"due_date\": \"Monday morning\",\n      \"notes\": \"Paul will pull the latest budget spreadsheet. There is a risk this could slip.\"\n    },\n    {\n      \"task\": \"Prepare the job description/posting\",\n      \"owner\": \"Unassigned\",\n      \"due_date\": \"Before the next sprint kicks off\",\n      \"notes\": \"The team discussed drafting it themselves using last quarter's template, but no specific individual has taken ownership of this task yet.\"\n    },\n    {\n      \"task\": \"Share the job posting with the team for tweaks\",\n      \"owner\": \"Team\",\n      \"due_date\": \"After posting is prepared\",\n      \"notes\": \"To be done once the posting is ready.\"\n    }\n  ],\n  \"decisions\": [\n    \"Proceed with hiring for the senior developer role.\",\n    \"Wait for Sam's final confirmation before officially posting the job description to ensure alignment.\",\n    \"The job posting must be live before the next sprint begins.\"\n  ],\n  \"open_questions\": [\n    \"When will Sam return to provide the final sign-off on the job posting?\",\n    \"Who will take ownership of drafting the job description if Sam is unavailable?\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.018217522,
+  "prompt_tokens": 525,
+  "prompt_time": 0.038234939,
+  "completion_tokens": 309,
+  "completion_time": 0.611590379,
+  "total_tokens": 834,
+  "total_time": 0.649825318
+ },
+ "latency_s": 0.75
+}

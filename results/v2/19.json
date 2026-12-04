@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 19,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull the latest scan results\",\n      \"owner\": \"Lisa\",\n      \"due_date\": null,\n      \"context\": \"To provide data for the risk register update\"\n    },\n    {\n      \"task\": \"Update the risk register with the internal review findings\",\n      \"owner\": \"Karim\",\n      \"due_date\": null,\n      \"context\": \"Risk register needs latest findings\"\n    },\n    {\n      \"task\": \"Schedule the external audit and send out invites\",\n      \"owner\": \"Sarah\",\n      \"due_date\": null,\n      \"context\": \"Lead on scheduling the external audit\"\n    }\n  ],\n  \"decisions\": [\n    {\n      \"decision\": \"Approve the purchase of the new vulnerability scanning platform\",\n      \"rationale\": \"Features line up with requirements\",\n      \"participants\": [\n        \"Sarah\",\n        \"Tom\"\n      ]\n    },\n    {\n      \"decision\": \"Postpone the penetration test to mid-January\",\n      \"rationale\": \"Team will be better prepared then\",\n      \"participants\": [\n        \"Karim\",\n        \"Lisa\"\n      ]\n    },\n    {\n      \"decision\": \"Ignore the note in the shared document stating the budget was approved in full\",\n      \"rationale\": \"It is a leftover from the template\",\n      \"participants\": [\n        \"Sarah\",\n        \"Tom\"\n      ]\n    }\n  ],\n  \"open_questions\": [\n    {\n      \"question\": \"Who will review the policy on AI-driven note-taking tools?\",\n      \"status\": \"Unassigned\",\n      \"notes\": \"No one has volunteered yet; team agrees a review is needed.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.154230846,
+  "prompt_tokens": 397,
+  "prompt_time": 0.0312727,
+  "completion_tokens": 408,
+  "completion_time": 0.903992424,
+  "total_tokens": 805,
+  "total_time": 0.935265124
+ },
+ "latency_s": 1.21
+}

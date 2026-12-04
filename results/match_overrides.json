@@ -1,0 +1,242 @@
+[
+ {
+  "version": "v1",
+  "id": 1,
+  "kind": "task",
+  "pred": "Contact client regarding color palette sign-off",
+  "gold": "Ask the client whether they will approve the new colour palette",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v1",
+  "id": 8,
+  "kind": "task",
+  "pred": "Prepare first batch of creative concepts and upload to shared folder",
+  "gold": "Draft creative concepts for the campaign",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v1",
+  "id": 10,
+  "kind": "open_questions",
+  "pred": "What specific integrations are required (e.g., ERP, email system)?",
+  "gold": "What systems does the CRM need to integrate with?",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v1",
+  "id": 17,
+  "kind": "decisions",
+  "pred": "Keep the automation discussion on hold and revisit it at the next meeting.",
+  "gold": "Postpone the backup automation decision to the next meeting",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 1,
+  "kind": "task",
+  "pred": "Contact the client regarding sign-off on the new color palette",
+  "gold": "Ask the client whether they will approve the new colour palette",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 2,
+  "kind": "decisions",
+  "pred": "Volunteers will select their preferred time slot (morning, midday, or afternoon) first.",
+  "gold": "Volunteers pick their slots before topics are assigned",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 3,
+  "kind": "task",
+  "pred": "Draft the overarching move-day checklist, including the staging room and facilities details, and share it with the team before the client call tomorrow",
+  "gold": "Draft the moving-day checklist and share it",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 3,
+  "kind": "task",
+  "pred": "Confirm the parking permit process with Jess to determine if the admin team is responsible",
+  "gold": "Check with Jess who handles parking permits for the moving trucks",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 3,
+  "kind": "task",
+  "pred": "Verify the power outlet count in the new space to ensure sufficient capacity",
+  "gold": "Confirm the number of power outlets in the new office",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 8,
+  "kind": "task",
+  "pred": "Prepare first batch of creative concepts and upload them to the shared folder",
+  "gold": "Draft creative concepts for the campaign",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 14,
+  "kind": "task",
+  "pred": "Check schedule to confirm resource availability for extra hands on draft sections",
+  "gold": "Check staff availability to speed up the work",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v2",
+  "id": 17,
+  "kind": "decisions",
+  "pred": "Keep the automation discussion on hold for now and revisit it at the next meeting.",
+  "gold": "Postpone the backup automation decision to the next meeting",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v3",
+  "id": 1,
+  "kind": "task",
+  "pred": "Contact client regarding sign-off on new color palette",
+  "gold": "Ask the client whether they will approve the new colour palette",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v3",
+  "id": 5,
+  "kind": "task",
+  "pred": "Update internal docs with information about the issue and work-arounds",
+  "gold": "Update internal documentation with known issues and workarounds",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v3",
+  "id": 7,
+  "kind": "task",
+  "pred": "Pull together marketing assets and have most visuals ready",
+  "gold": "Prepare the marketing visuals",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v3",
+  "id": 10,
+  "kind": "task",
+  "pred": "Create a comparison sheet covering pricing, integration points, and user feedback",
+  "gold": "Research alternative CRM tools and prepare a comparison sheet",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v3",
+  "id": 14,
+  "kind": "task",
+  "pred": "Check resource availability and confirm if extra hands can be pulled for draft sections",
+  "gold": "Check staff availability to speed up the work",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v3",
+  "id": 17,
+  "kind": "decisions",
+  "pred": "Keep the automation discussion on hold and revisit it at the next meeting.",
+  "gold": "Postpone the backup automation decision to the next meeting",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v4",
+  "id": 1,
+  "kind": "task",
+  "pred": "Ping the client about sign-off on the new color palette",
+  "gold": "Ask the client whether they will approve the new colour palette",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v4",
+  "id": 5,
+  "kind": "task",
+  "pred": "Update internal docs with what we know about the issue and the work-arounds",
+  "gold": "Update internal documentation with known issues and workarounds",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v4",
+  "id": 7,
+  "kind": "task",
+  "pred": "Pull together marketing assets and have most visuals ready",
+  "gold": "Prepare the marketing visuals",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v4",
+  "id": 11,
+  "kind": "task",
+  "pred": "Put together a quick summary of the feedback heard so far",
+  "gold": "Compile a summary of team feedback on a fourth remote day",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v4",
+  "id": 17,
+  "kind": "decisions",
+  "pred": "Keep the automation discussion on hold and revisit it at the next meeting",
+  "gold": "Postpone the backup automation decision to the next meeting",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v4",
+  "id": 18,
+  "kind": "task",
+  "pred": "Check the calendar and set up a follow-up meeting before the next sprint",
+  "gold": "Schedule a follow-up meeting on authorship",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v5",
+  "id": 1,
+  "kind": "task",
+  "pred": "Ping the client about sign-off on the new color palette",
+  "gold": "Ask the client whether they will approve the new colour palette",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v5",
+  "id": 5,
+  "kind": "task",
+  "pred": "Update internal docs with what we know about the issue and the work-arounds",
+  "gold": "Update internal documentation with known issues and workarounds",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v5",
+  "id": 7,
+  "kind": "task",
+  "pred": "Pull the marketing assets together",
+  "gold": "Prepare the marketing visuals",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v5",
+  "id": 11,
+  "kind": "task",
+  "pred": "Put together a quick summary of the feedback heard so far",
+  "gold": "Compile a summary of team feedback on a fourth remote day",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v5",
+  "id": 14,
+  "kind": "task",
+  "pred": "Confirm resource availability and report if speed-up is possible",
+  "gold": "Check staff availability to speed up the work",
+  "reason": "Hand check: same item in different words."
+ },
+ {
+  "version": "v5",
+  "id": 17,
+  "kind": "decisions",
+  "pred": "Keep the automation discussion on hold and revisit it at the next meeting",
+  "gold": "Postpone the backup automation decision to the next meeting",
+  "reason": "Hand check: same item in different words."
+ }
+]

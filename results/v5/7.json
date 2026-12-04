@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 7,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together the final launch checklist items and ensure everything is in place\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"by the end of the week\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Pull the marketing assets together\",\n      \"owner\": \"Anna\",\n      \"deadline\": \"by tomorrow afternoon\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Inform the sales team about the launch details\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Prepare sales collateral\",\n      \"owner\": null,\n      \"deadline\": null,\n      \"status\": \"unassigned\"\n    },\n    {\n      \"task\": \"Contact the regional lead regarding the go-to-market strategy for Region X\",\n      \"owner\": \"Anna\",\n      \"deadline\": \"after the meeting\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Ensure legal sign-off, QA sign-off, and press release draft are checked off\",\n      \"owner\": \"Kevin\",\n      \"deadline\": \"by Friday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Have graphics and copy ready for the press release\",\n      \"owner\": \"Anna\",\n      \"deadline\": \"by tomorrow afternoon\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"The launch date is confirmed for November 15\",\n    \"The pricing model is set to the two-tier model discussed last week\"\n  ],\n  \"open_questions\": [\n    \"What is the go-to-market strategy for Region X?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.101618404,
+  "prompt_tokens": 1499,
+  "prompt_time": 0.114863124,
+  "completion_tokens": 415,
+  "completion_time": 0.880626923,
+  "total_tokens": 1914,
+  "total_time": 0.995490047
+ },
+ "latency_s": 1.19
+}

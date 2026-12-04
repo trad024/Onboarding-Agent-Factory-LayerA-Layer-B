@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 3,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"actionItems\": [\n    {\n      \"description\": \"Draft the overarching move-day checklist, including the staging room and facilities details, and share it with the team before the client call tomorrow\",\n      \"assignedTo\": \"Alice\",\n      \"dueDate\": \"End of day today\"\n    },\n    {\n      \"description\": \"Confirm the parking permit process with Jess to determine if the admin team is responsible\",\n      \"assignedTo\": \"Laura\",\n      \"dueDate\": \"As soon as possible\"\n    },\n    {\n      \"description\": \"Email the IT department to secure a disconnection and reconnection window for next Thursday\",\n      \"assignedTo\": \"Sarah\",\n      \"dueDate\": \"Before next Thursday\"\n    },\n    {\n      \"description\": \"Verify the power outlet count in the new space to ensure sufficient capacity\",\n      \"assignedTo\": \"Sarah\",\n      \"dueDate\": \"After the meeting\"\n    }\n  ],\n  \"decisions\": [\n    {\n      \"description\": \"The loading dock is reserved for the 3rd of the month\",\n      \"decidedBy\": \"Laura\"\n    },\n    {\n      \"description\": \"The in-house facilities crew will handle the moving of heavy items using their forklift\",\n      \"decidedBy\": \"Alice and Laura\"\n    },\n    {\n      \"description\": \"The third-floor conference room will be used as the designated staging area for boxes\",\n      \"decidedBy\": \"Alice, Laura, and Sarah\"\n    }\n  ],\n  \"openQuestions\": [\n    {\n      \"description\": \"Who is officially responsible for arranging parking permits for the moving trucks?\",\n      \"raisedBy\": \"Alice\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.102765461,
+  "prompt_tokens": 549,
+  "prompt_time": 0.041606815,
+  "completion_tokens": 393,
+  "completion_time": 0.800575651,
+  "total_tokens": 942,
+  "total_time": 0.842182466
+ },
+ "latency_s": 1.03
+}

@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 3,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Draft the overall checklist and share it\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"by the end of the day\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Call the building manager and lock down the dock for the 3rd\",\n      \"owner\": \"Laura\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Email the IT department to get a window for next Thursday\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check with Jess about who handles parking permits\",\n      \"owner\": \"Laura\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Confirm the power outlet count in the new space\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Get the IT schedule locked for next Thursday\",\n      \"owner\": \"Sarah\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Follow up on the power outlet question\",\n      \"owner\": \"Sarah\",\n      \"deadline\": \"after the meeting\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Send out the checklist draft\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"before the client call\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Note the staging room and facilities crew in the checklist\",\n      \"owner\": \"Alice\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Ping Jess about the parking permits\",\n      \"owner\": \"Laura\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Use the in-house facilities crew for heavy items\",\n    \"Use the third-floor conference room as the designated staging area\"\n  ],\n  \"open_questions\": []\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.018601609,
+  "prompt_tokens": 1599,
+  "prompt_time": 0.11336017,
+  "completion_tokens": 517,
+  "completion_time": 1.074641893,
+  "total_tokens": 2116,
+  "total_time": 1.1880020629999999
+ },
+ "latency_s": 1.32
+}

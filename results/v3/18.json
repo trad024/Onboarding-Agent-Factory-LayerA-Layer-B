@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 18,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Draft and send a clarification email regarding roles (review vs. authoring) to ensure everyone is on the same page\",\n      \"owner\": \"Laura\",\n      \"deadline\": \"mid-January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Pull together a brief summary of what has already been reviewed\",\n      \"owner\": \"David\",\n      \"deadline\": \"Wednesday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check the sprint schedule and send an invite for a follow-up meeting to define responsibilities\",\n      \"owner\": \"Mark\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Laura will only review the report and will not author any sections, including the methodology section.\"\n  ],\n  \"open_questions\": [\n    \"Who is responsible for authoring the methodology section?\",\n    \"What are the specific responsibilities of each team member for the report?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.126247435,
+  "prompt_tokens": 604,
+  "prompt_time": 0.059374111,
+  "completion_tokens": 246,
+  "completion_time": 0.44158606,
+  "total_tokens": 850,
+  "total_time": 0.500960171
+ },
+ "latency_s": 0.71
+}

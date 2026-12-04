@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 11,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Put together a quick summary of the feedback heard so far regarding the fourth remote day pilot\",\n      \"owner\": \"Alice\",\n      \"due_date\": \"End of the week\"\n    },\n    {\n      \"task\": \"Ensure a draft pilot schedule is ready for the next review\",\n      \"owner\": \"Unassigned (Team)\",\n      \"due_date\": \"Next month\"\n    }\n  ],\n  \"decisions\": [\n    \"The team will keep the conversation open regarding the fourth remote day pilot.\",\n    \"A draft pilot schedule is required as a placeholder to evaluate the concept, even though no specific owner has been assigned yet.\"\n  ],\n  \"open_questions\": [\n    \"What metrics will be used to measure if an extra remote day is worth it?\",\n    \"How will client-facing teams maintain steady service levels with an additional remote day?\",\n    \"Who will own the creation of the draft pilot schedule?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.018645161,
+  "prompt_tokens": 447,
+  "prompt_time": 0.034960726,
+  "completion_tokens": 224,
+  "completion_time": 0.500136701,
+  "total_tokens": 671,
+  "total_time": 0.535097427
+ },
+ "latency_s": 0.67
+}

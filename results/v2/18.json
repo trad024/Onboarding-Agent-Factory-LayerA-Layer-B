@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 18,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"owner\": \"Laura\",\n      \"task\": \"Draft and send a clarification email regarding her role (review only vs. authoring) to ensure alignment.\",\n      \"due_date\": \"Mid-January\"\n    },\n    {\n      \"owner\": \"David\",\n      \"task\": \"Pull together a brief summary of what has already been reviewed.\",\n      \"due_date\": \"Wednesday\"\n    },\n    {\n      \"owner\": \"Mark\",\n      \"task\": \"Check the sprint schedule and send an invite for a follow-up meeting to define roles.\",\n      \"due_date\": \"Before the next sprint\"\n    }\n  ],\n  \"decisions\": [\n    \"Laura will send a clarification email to resolve the ambiguity regarding her contribution to the report.\",\n    \"A follow-up meeting will be scheduled before the next sprint to finalize role assignments.\"\n  ],\n  \"open_questions\": [\n    \"What is the specific scope of Laura's contribution to the report (review only or authoring sections)?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.087204085,
+  "prompt_tokens": 515,
+  "prompt_time": 0.036216856,
+  "completion_tokens": 239,
+  "completion_time": 0.452595799,
+  "total_tokens": 754,
+  "total_time": 0.488812655
+ },
+ "latency_s": 0.81
+}

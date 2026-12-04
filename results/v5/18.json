@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 18,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Send a clarification email to align on roles\",\n      \"owner\": \"Laura\",\n      \"deadline\": \"mid-January\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Pull together a brief summary of what’s already been reviewed\",\n      \"owner\": \"David\",\n      \"deadline\": \"Wednesday\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Check the sprint schedule and send an invite for a follow-up meeting\",\n      \"owner\": \"Mark\",\n      \"deadline\": \"before the next sprint\",\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [],\n  \"open_questions\": [\n    \"Is Laura responsible for authoring the methodology section or only reviewing the report?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.040275863,
+  "prompt_tokens": 1565,
+  "prompt_time": 0.136748989,
+  "completion_tokens": 197,
+  "completion_time": 0.950128321,
+  "total_tokens": 1762,
+  "total_time": 1.08687731
+ },
+ "latency_s": 1.24
+}

@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 16,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Prepare final build for beta testing\",\n      \"owner\": \"Kevin\",\n      \"due_date\": \"Monday morning\"\n    },\n    {\n      \"task\": \"Update app store screenshots and description (metadata)\",\n      \"owner\": \"Lisa\",\n      \"due_date\": null\n    },\n    {\n      \"task\": \"Check with marketing lead regarding additional assets for launch campaign\",\n      \"owner\": \"Lisa\",\n      \"due_date\": null\n    }\n  ],\n  \"decisions\": [\n    \"Release beta version to internal testers next week\",\n    \"Kevin will handle the final build preparation instead of Tom\"\n  ],\n  \"open_questions\": [\n    \"Will the marketing team need additional assets (graphics or videos) for the launch campaign?\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.065137292,
+  "prompt_tokens": 328,
+  "prompt_time": 0.033231515,
+  "completion_tokens": 196,
+  "completion_time": 0.703226091,
+  "total_tokens": 524,
+  "total_time": 0.736457606
+ },
+ "latency_s": 0.9
+}

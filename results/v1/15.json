@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 15,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Update the financial model with the new $120,000 budget figure\",\n      \"owner\": \"Emma\",\n      \"due_date\": \"January 15th\"\n    },\n    {\n      \"task\": \"Email the primary vendor regarding the revised spending cap\",\n      \"owner\": \"Omar\",\n      \"due_date\": \"Tomorrow afternoon\"\n    },\n    {\n      \"task\": \"Prepare a revised Q1 forecast based on the $120,000 limit\",\n      \"owner\": \"John\",\n      \"due_date\": \"In about two weeks\"\n    },\n    {\n      \"task\": \"Verify backups of earlier budget proposal documents before deletion\",\n      \"owner\": \"John\",\n      \"due_date\": \"Before archiving/deletion\"\n    },\n    {\n      \"task\": \"Archive earlier budget proposal documents\",\n      \"owner\": \"Team (Emma, Omar, John)\",\n      \"due_date\": \"Immediate\"\n    }\n  ],\n  \"decisions\": [\n    \"The final approved Q1 marketing budget is set at $120,000.\",\n    \"The trade show will be retained in the budget.\",\n    \"The new social platform rollout costs will be covered within the new budget cap.\",\n    \"Earlier budget proposal documents will be archived after backup verification.\"\n  ],\n  \"open_questions\": []\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.026312527,
+  "prompt_tokens": 579,
+  "prompt_time": 0.053287806,
+  "completion_tokens": 330,
+  "completion_time": 1.372101083,
+  "total_tokens": 909,
+  "total_time": 1.425388889
+ },
+ "latency_s": 1.53
+}

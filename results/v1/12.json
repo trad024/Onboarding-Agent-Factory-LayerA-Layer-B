@@ -1,0 +1,20 @@
+{
+ "version": "v1",
+ "id": 12,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "cd41c089e0ff",
+ "output": "```json\n{\n  \"action_items\": [\n    {\n      \"task\": \"Run a short-term pilot on AWS to test peak load handling\",\n      \"owner\": \"Paul\",\n      \"status\": \"Proposed\"\n    },\n    {\n      \"task\": \"Set up a quick benchmark on GCP for ML workloads\",\n      \"owner\": \"David\",\n      \"status\": \"Proposed\"\n    },\n    {\n      \"task\": \"Gather security and compliance documentation from AWS, Azure, and GCP\",\n      \"owner\": \"Karim\",\n      \"status\": \"Proposed\"\n    },\n    {\n      \"task\": \"Monitor Azure compatibility for services tightly coupled with the existing Microsoft ecosystem\",\n      \"owner\": \"John\",\n      \"status\": \"Proposed\"\n    }\n  ],\n  \"decisions\": [],\n  \"open_questions\": [\n    \"Which cloud provider offers the best overall fit considering service breadth, cost, compliance, and existing tech stack integration?\",\n    \"How will the results of the AWS pilot and GCP benchmark influence the final vendor selection?\"\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.027929066,
+  "prompt_tokens": 336,
+  "prompt_time": 0.03142013,
+  "completion_tokens": 253,
+  "completion_time": 0.572289681,
+  "total_tokens": 589,
+  "total_time": 0.603709811
+ },
+ "latency_s": 0.8
+}

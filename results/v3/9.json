@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 9,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Send an email to the client asking for the missing documents\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"today\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Sketch a provisional data schema based on typical chatbot requirements\",\n      \"owner\": \"Julia\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Investigate available conversion tools for PDFs, DOCX, XML, and CSV\",\n      \"owner\": \"Youssef\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Note possible document formats in the internal documentation\",\n      \"owner\": \"Youssef\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Draft the agenda for the next project sync meeting\",\n      \"owner\": \"Julia\",\n      \"deadline\": null,\n      \"status\": \"tentative\"\n    }\n  ],\n  \"decisions\": [\n    \"The team will prepare for multilingual content, including English and French.\",\n    \"The team will prepare for various document formats, including PDF, Word, raw XML, and spreadsheets.\",\n    \"The team will not wait a day to contact the client; a reminder will be sent immediately.\"\n  ],\n  \"open_questions\": [\n    \"What specific format will the client use for the documents?\",\n    \"What language(s) will the documents be in?\",\n    \"When will the client actually send the documents?\",\n    \"When is the next project sync meeting scheduled?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.075350517,
+  "prompt_tokens": 596,
+  "prompt_time": 0.054205309,
+  "completion_tokens": 391,
+  "completion_time": 1.257525027,
+  "total_tokens": 987,
+  "total_time": 1.311730336
+ },
+ "latency_s": 1.49
+}

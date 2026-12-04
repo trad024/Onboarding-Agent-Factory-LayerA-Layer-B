@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 2,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Create a draft sign-up sheet for volunteers\",\n      \"owner\": \"Kevin\",\n      \"due_date\": \"Friday\"\n    },\n    {\n      \"task\": \"Define the training modules (morning, midday, afternoon)\",\n      \"owner\": \"Kevin and John\",\n      \"due_date\": null\n    },\n    {\n      \"task\": \"Create an outline for each module\",\n      \"owner\": \"Unassigned\",\n      \"due_date\": \"Next Thursday\"\n    }\n  ],\n  \"decisions\": [\n    \"Volunteers will select their preferred time slot (morning, midday, or afternoon) first.\",\n    \"Kevin will match volunteers to specific training topics after slot selection.\",\n    \"The workshop day will be split into three slots: morning, midday, and afternoon.\",\n    \"The deadline for the agenda outline is next Thursday.\"\n  ],\n  \"open_questions\": [\n    \"Who should take on the creation of the outline for each module?\",\n    \"What is the maximum number of participants per slot? (Proposed cap of 10, but to be asked to the team)\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.087658936,
+  "prompt_tokens": 432,
+  "prompt_time": 0.031570392,
+  "completion_tokens": 270,
+  "completion_time": 0.553173586,
+  "total_tokens": 702,
+  "total_time": 0.584743978
+ },
+ "latency_s": 1.76
+}

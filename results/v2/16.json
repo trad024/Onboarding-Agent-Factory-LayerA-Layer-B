@@ -1,0 +1,20 @@
+{
+ "version": "v2",
+ "id": 16,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "333b454970ac",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Prepare the final build for beta testing\",\n      \"owner\": \"Kevin\",\n      \"due_date\": \"Monday morning\"\n    },\n    {\n      \"task\": \"Update app store screenshots and description (metadata)\",\n      \"owner\": \"Lisa\",\n      \"due_date\": null\n    },\n    {\n      \"task\": \"Check with the marketing lead regarding additional assets needed for the launch campaign\",\n      \"owner\": \"Lisa\",\n      \"due_date\": null\n    }\n  ],\n  \"decisions\": [\n    \"The beta version will be released to internal testers early next week.\"\n  ],\n  \"open_questions\": [\n    \"Will the marketing team need additional assets (graphics or videos) for the launch campaign?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.017995908,
+  "prompt_tokens": 401,
+  "prompt_time": 0.030296925,
+  "completion_tokens": 185,
+  "completion_time": 0.372739552,
+  "total_tokens": 586,
+  "total_time": 0.403036477
+ },
+ "latency_s": 0.51
+}

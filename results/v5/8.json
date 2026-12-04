@@ -1,0 +1,20 @@
+{
+ "version": "v5",
+ "id": 8,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "eb7114ef40e5",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Pull together creative concepts and have a first batch ready\",\n      \"owner\": \"Ahmed\",\n      \"deadline\": \"Monday morning\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Put creative drafts into the shared folder\",\n      \"owner\": \"Ahmed\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Follow up with finance and push for a budget confirmation\",\n      \"owner\": \"Alice\",\n      \"deadline\": \"before the week’s out\",\n      \"status\": \"committed\"\n    },\n    {\n      \"task\": \"Map out a few low-cost channel options\",\n      \"owner\": \"Ahmed\",\n      \"deadline\": null,\n      \"status\": \"committed\"\n    }\n  ],\n  \"decisions\": [\n    \"Hold off on final media-buy decisions until the budget is confirmed\"\n  ],\n  \"open_questions\": [\n    \"What ROI are we aiming for on this campaign?\",\n    \"Which social platforms should we prioritize once the budget is approved?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.01814461,
+  "prompt_tokens": 1599,
+  "prompt_time": 0.125771147,
+  "completion_tokens": 267,
+  "completion_time": 0.678025971,
+  "total_tokens": 1866,
+  "total_time": 0.803797118
+ },
+ "latency_s": 0.93
+}

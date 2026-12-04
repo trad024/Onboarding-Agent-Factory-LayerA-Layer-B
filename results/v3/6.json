@@ -1,0 +1,20 @@
+{
+ "version": "v3",
+ "id": 6,
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "max_tokens": 2048,
+ "prompt_sha": "f2563fd682ff",
+ "output": "{\n  \"action_items\": [\n    {\n      \"task\": \"Review the budget for the new hire\",\n      \"owner\": \"Paul\",\n      \"deadline\": \"Monday morning\",\n      \"status\": \"tentative\"\n    },\n    {\n      \"task\": \"Prepare and send the job posting\",\n      \"owner\": null,\n      \"deadline\": \"Before the next sprint\",\n      \"status\": \"unassigned\"\n    }\n  ],\n  \"decisions\": [\n    \"Proceed with hiring for the senior developer role\",\n    \"Wait for Sam's confirmation before posting the job description\"\n  ],\n  \"open_questions\": [\n    \"When will Sam be back to give the final sign-off on the job posting?\"\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "queue_time": 0.027070156,
+  "prompt_tokens": 687,
+  "prompt_time": 0.070674528,
+  "completion_tokens": 171,
+  "completion_time": 0.562863593,
+  "total_tokens": 858,
+  "total_time": 0.633538121
+ },
+ "latency_s": 0.76
+}
