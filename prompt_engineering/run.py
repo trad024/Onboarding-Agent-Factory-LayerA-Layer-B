@@ -1,11 +1,11 @@
-"""Run prompt versions on the fixed inputs and save every raw answer.
+"""Run prompt versions on the fixed inputs and save every trace in Laminar.
 
 python run.py v1 --limit 5      # pilot: first 5 meetings only
 python run.py v1 v2 v3 v4 v5    # all 20 meetings + the injection test document
 
-Answers go to results/<version>/<id>.json. Existing answers made with the same prompt
-text are skipped, so an interrupted run continues where it stopped.
-Uses only the standard library. Reads GROQ_API_KEY from the environment or a .env file.
+Successful answers and every API attempt are recorded in Laminar. Existing successful
+traces made with the same prompt text are skipped, so an interrupted run resumes there.
+Reads GROQ_API_KEY and LMNR_PROJECT_API_KEY from the environment or a .env file.
 """
 import argparse
 import hashlib
@@ -15,6 +15,10 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+from lmnr import Attributes
+
+from laminar_store import LaminarError, SPAN_NAME, flush as flush_laminar, initialize as initialize_laminar, recorded_answers
 
 HERE = Path(__file__).parent
 MODEL = "qwen/qwen3.8-27b"
@@ -51,61 +55,140 @@ def seconds(text: str) -> float:
     return total
 
 
-def ask(prompt: str, key: str) -> dict:
+def ask(prompt: str, key: str, Laminar, trace_input: dict, parent=None) -> dict:
+    # parent: the run span's context. The flush between attempts drops the SDK's
+    # implicit current span, so every attempt is attached to it explicitly.
     body = json.dumps({"model": MODEL, "messages": [{"role": "user", "content": prompt}], **SETTINGS}).encode()
     headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "prompt-lab"}
     for attempt in range(6):
         started = time.monotonic()
+        failure = None
+        answer = None
+        retryable = False
+        retry_wait = 0
+        attempt_input = {"kind": "answer_attempt", **trace_input, "attempt": attempt + 1}
         try:
-            with urllib.request.urlopen(urllib.request.Request(URL, body, headers), timeout=120) as r:
-                data = json.loads(r.read())
-                left = int(r.headers.get("x-ratelimit-remaining-tokens", MIN_TOKENS_LEFT))
-                if left < MIN_TOKENS_LEFT:
-                    time.sleep(seconds(r.headers.get("x-ratelimit-reset-tokens", "10s")) + 1)
-                return {"output": data["choices"][0]["message"]["content"],
-                        "finish_reason": data["choices"][0].get("finish_reason"),
-                        "usage": data.get("usage", {}),
-                        "latency_s": round(time.monotonic() - started, 2)}
+            with Laminar.start_as_current_span(name=SPAN_NAME, input=attempt_input, span_type="LLM",
+                                                  parent_span_context=parent) as attempt_span:
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(URL, body, headers), timeout=120) as r:
+                        data = json.loads(r.read())
+                        left = int(r.headers.get("x-ratelimit-remaining-tokens", MIN_TOKENS_LEFT))
+                        answer = {"output": data["choices"][0]["message"]["content"],
+                                  "finish_reason": data["choices"][0].get("finish_reason"),
+                                  "usage": data.get("usage", {}),
+                                  "latency_s": round(time.monotonic() - started, 2)}
+                        usage = answer["usage"]
+                        Laminar.set_span_attributes({
+                            Attributes.PROVIDER: "groq",
+                            Attributes.REQUEST_MODEL: MODEL,
+                            Attributes.RESPONSE_MODEL: data.get("model", MODEL),
+                            Attributes.INPUT_TOKEN_COUNT: usage.get("prompt_tokens", 0),
+                            Attributes.OUTPUT_TOKEN_COUNT: usage.get("completion_tokens", 0),
+                        })
+                        if left < MIN_TOKENS_LEFT:
+                            time.sleep(seconds(r.headers.get("x-ratelimit-reset-tokens", "10s")) + 1)
+                except urllib.error.HTTPError as e:
+                    detail = e.read().decode(errors="replace")[:1000]
+                    failure = f"HTTP {e.code}: {detail}"
+                    retryable = e.code in (429, 500, 502, 503) and attempt < 5
+                    if retryable:
+                        retry_wait = float(e.headers.get("retry-after") or 20) + 1
+                except (urllib.error.URLError, TimeoutError) as e:
+                    failure = f"Network error: {e}"
+                    retryable = attempt < 5
+                except Exception as e:
+                    failure = f"{type(e).__name__}: {e}"
+
+                if answer is not None:
+                    attempt_span.set_output({"status": "success", "answer": answer})
+                else:
+                    attempt_span.set_output({"status": "retrying" if retryable else "failed",
+                                             "error": failure,
+                                             "latency_s": round(time.monotonic() - started, 2)})
+            flush_laminar(Laminar)
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503) or attempt == 5:
-                raise SystemExit(f"API error {e.code}: {e.read().decode()[:300]}")
-            wait = float(e.headers.get("retry-after") or 20) + 1
-            print(f"  {e.code}, waiting {wait:.0f}s", flush=True)
-            time.sleep(wait)
-        except (urllib.error.URLError, TimeoutError) as e:
-            if attempt == 5:
-                raise
-            print(f"  network error ({e}), retrying", flush=True)
-            time.sleep(10)
+            # Defensive: exceptions thrown while leaving the SDK context must not
+            # be mistaken for a Groq retry.
+            raise LaminarError(f"Laminar tracing failed: {e}") from e
+        if answer is not None:
+            return answer
+        if retryable:
+            if failure.startswith("HTTP "):
+                status = failure.split(":", 1)[0].removeprefix("HTTP ")
+                print(f"  {status}, waiting {retry_wait:.0f}s", flush=True)
+                time.sleep(retry_wait)
+            else:
+                print(f"  {failure}, retrying", flush=True)
+                time.sleep(10)
+            continue
+        raise RuntimeError(failure or "Groq request failed")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("versions", nargs="+")
     parser.add_argument("--limit", type=int, help="only the first N meetings, no injection test")
+    parser.add_argument("--force", action="store_true", help="re-run even if already recorded")
     args = parser.parse_args()
 
     meetings = [json.loads(l) for l in (HERE / "data" / "gold.jsonl").read_text(encoding="utf-8").splitlines() if l]
     if args.limit:
         meetings = meetings[:args.limit]
     else:
-        meetings.append(json.loads((HERE / "data" / "injection_test.json").read_text(encoding="utf-8")))
+        injection_path = HERE / "data" / "injection_test.json"
+        if injection_path.exists():
+            meetings.append(json.loads(injection_path.read_text(encoding="utf-8")))
     key = api_key()
+    try:
+        Laminar = initialize_laminar()
+        saved = recorded_answers()
+    except LaminarError as e:
+        raise SystemExit(str(e)) from e
 
     for version in args.versions:
         template = (HERE / "prompts" / f"{version}.txt").read_text(encoding="utf-8")
         prompt_sha = hashlib.sha256(template.encode()).hexdigest()[:12]
-        out_dir = HERE / "results" / version
-        out_dir.mkdir(parents=True, exist_ok=True)
         for m in meetings:
-            path = out_dir / f"{m['id']}.json"
-            if path.exists() and json.loads(path.read_text(encoding="utf-8")).get("prompt_sha") == prompt_sha:
+            if not args.force and saved.get((version, str(m["id"])), {}).get("prompt_sha") == prompt_sha:
                 continue
-            answer = ask(template.replace("{transcript}", m["transcript"]), key)
-            record = {"version": version, "id": m["id"], "model": MODEL, **SETTINGS, "prompt_sha": prompt_sha, **answer}
-            path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
+            prompt = template.replace("{transcript}", m["transcript"])
+            record = {"version": version, "id": m["id"], "model": MODEL, **SETTINGS,
+                      "prompt_sha": prompt_sha}
+            try:
+                with Laminar.start_as_current_span(
+                    name="prompt-lab-run",
+                    input={**record, "prompt": prompt, "transcript": m["transcript"]},
+                ) as run_span:
+                    try:
+                        answer = ask(prompt, key, Laminar, {
+                            "version": version, "meeting_id": str(m["id"]),
+                            "prompt_sha": prompt_sha, "model": MODEL, "settings": SETTINGS,
+                        }, Laminar.get_laminar_span_context())
+                        run_span.set_output({"status": "success", **answer})
+                    except Exception as e:
+                        run_span.set_output({"status": "failed", "error": f"{type(e).__name__}: {e}"})
+                        raise
+                flush_laminar(Laminar)
+            except LaminarError as e:
+                raise SystemExit(str(e)) from e
+            except Exception as e:
+                # The child attempt has already been flushed. Flush the parent
+                # too so its terminal failure is visible in the trace tree.
+                try:
+                    flush_laminar(Laminar)
+                except LaminarError as trace_error:
+                    raise SystemExit(str(trace_error)) from trace_error
+                raise SystemExit(f"{version} meeting {m['id']} failed: {e}") from e
             print(f"{version} meeting {m['id']}: {answer['usage'].get('total_tokens')} tokens, "
                   f"{answer['latency_s']}s", flush=True)
+            saved[(version, str(m["id"]))] = {**record, **answer}
+
+    try:
+        if Laminar.shutdown() is False:
+            raise LaminarError("Laminar shutdown did not confirm trace delivery.")
+    except Exception as e:
+        raise SystemExit(f"Laminar shutdown failed: {e}") from e
 
 
 if __name__ == "__main__":
